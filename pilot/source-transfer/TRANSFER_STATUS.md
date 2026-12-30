@@ -1,7 +1,9 @@
 # Source transfer status
 
-The 1.4.1 archive was extracted and inspected locally. It contains the actual browser application, client wrapper, startup diagnostics, two SQL migrations, HTML shell, headers and two PNG brand assets.
+The 1.4.1 archive was extracted and inspected locally. The sanitized source package is prepared, but the application source files have **not yet been committed** to this repository.
 
-The archive's `config.js` contains staging project configuration. It is intentionally excluded from the repository. Use the sanitized `pilot/config.example.js` and a local ignored config file instead.
+The original staging configuration is retained separately in the user's private ChatGPT Library at `/Inchstones/Private/Staging/config.js`. It is not part of this public repository. The repository's `pilot/config.example.js` is a placeholder template; copy it to a local `config.js` and supply the appropriate staging project URL and publishable key.
 
-The source files are not yet committed. The transfer mechanism available in this session accepts text or base64 content but does not expose a direct local-file-to-GitHub upload. Compressed source snapshots are being staged as GitHub blobs to avoid manually rewriting source code. No source file should be considered transferred until its decompressed contents are verified against the archive.
+The staging URL and publishable key are not service-role credentials. The key is intended for browser use, but the actual values are kept out of the public repository to keep environment configuration separate and reduce accidental exposure. Never put a Supabase secret/service_role key in browser code or GitHub.
+
+No application source file should be considered transferred until it has been committed and verified against the sanitized archive.
