@@ -1,0 +1,16 @@
+# Local environment configuration — never commit
+config.js
+**/config.js
+.env
+.env.*
+!.env.example
+
+# Local/private participant and operational data
+*participant*data*.json
+*starter*data*.json
+*.sqlite
+*.db
+
+# Local development artifacts
+.DS_Store
+node_modules/
